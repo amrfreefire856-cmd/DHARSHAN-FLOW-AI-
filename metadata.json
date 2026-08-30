@@ -1,0 +1,6 @@
+{
+  "name": "Darshan Flow AI",
+  "description": "AI-Powered Pilgrim Flow Management System and Digital Twin Crowd Simulator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
